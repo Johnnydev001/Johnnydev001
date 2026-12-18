@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/joao-saraiva-pt/">LinkedIn</a> ·
-  <a href="https://github.com/Johnnydev001">GitHub</a>
+  <a href="https://github.com/Johnnydev001">GitHub</a> ·
+  <a href="https://joao-saraiva-dev.netlify.app/">Website</a>
 </p>
 
 <p align="center">
