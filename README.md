@@ -1,7 +1,7 @@
 <h1 align="center">João Saraiva</h1>
 
 <p align="center">
-  <strong>Software Developer · Full-stack &amp; DevOps</strong><br>
+  <strong>Software Developer · Full-stack Engineer</strong><br>
   Covilhã, Portugal
 </p>
 
@@ -18,7 +18,7 @@
   <a href="#personal-tastes">Personal tastes</a>
 </p>
 
-I have six years of experience building and improving software across **automotive, e-commerce, healthcare, and telecommunications**. My work spans fleet-management microservices, multilingual checkout, and an interactive 3D vehicle configurator.
+I have 6 years of experience building and improving software across **automotive, e-commerce, healthcare, and telecommunications**. My work spans fleet-management microservices, multilingual checkout, and an interactive 3D vehicle configurator.
 
 ## Work in progress
 
@@ -74,7 +74,7 @@ Built with React, TypeScript, and Tailwind CSS, with GitHub and Netlify for vers
 
 I enjoy solving problems with teams across disciplines, supporting colleagues, and keeping delivery focused on what clients need.
 
-**Personal tastes:**
+## Personal tastes:
 
 - **Sports:** Weightlifting, mountain biking, swimming, and soccer.
 - **Music:** Mostly eletronic dance music. My current favourite is _Synchronize_ by Metrik.
