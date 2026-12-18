@@ -1,90 +1,85 @@
-# Hi👋
+<h1 align="center">João Saraiva</h1>
 
-I'm a passionate full-stack developer nestled in the beautiful Portuguese countryside, where I blend the tranquility of nature with the dynamic world of software development. I thrive on building high-quality, user-centric digital experiences.
+<p align="center">
+  <strong>Software Developer · Full-stack &amp; DevOps</strong><br>
+  Covilhã, Portugal
+</p>
 
-## Experience
+<p align="center">
+  <a href="https://www.linkedin.com/in/joao-saraiva-pt/">LinkedIn</a> ·
+  <a href="https://github.com/Johnnydev001">GitHub</a>
+</p>
 
-With around 6 years of experience and currently working at Diconium (Lisbon, Portugal) as a Fullstack Developer, I've had the privilege of working with a diverse range of technologies, honing my skills in delivering robust and scalable software solutions. This experience has instilled in me a strong sense of responsibility and a commitment to quality craftsmanship.
+<p align="center">
+  <a href="#work-in-progress">Work in progress</a> ·
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#education-and-credentials">Education &amp; credentials</a> ·
+  <a href="#personal-tastes">Personal tastes</a>
+</p>
 
-My core focus lies in creating engaging and performant front-end applications, but my full-stack background allows me to understand and contribute to the entire development lifecycle. I'm always looking for new challenges and enjoy collaborating with experienced teams, believing that shared goals and constructive feedback are the foundation of collective growth.
+I have six years of experience building and improving software across **automotive, e-commerce, healthcare, and telecommunications**. My work spans fleet-management microservices, multilingual checkout, and an interactive 3D vehicle configurator.
 
-## Tech Stack
+## Work in progress
 
-Here's a glimpse into my toolbox:
+**Cycling events in Portugal** — I'm finalizing a web app that scrapes Portuguese cycling event listings once a week. Users will be able to browse and bookmark events and subscribe to a custom newsletter.
 
-**Frontend Frameworks & Libraries:**
+## Selected work
 
-* React/Next.js
-* Vue.js/Nuxt.js
-* Typescript
-* Astro JS
-* Angular
-* Three.js
-* CSS, SCSS & Tailwind CSS
-* Redux
+### Diconium Portugal · 2022–Present
 
-**CMS:**
+- **MyFleetHub · Automotive** — Built fleet-management features across Next.js and Spring Boot services, including role-based access, OAuth 2.0, localized interfaces, REST APIs, and Kafka workflows.
+- **VDC · Automotive** — Improved Azure security, reduced cloud costs through storage lifecycle policies and service-tier changes, and provided L2 on-call support.
+- **Company Innovation Hub · R&D** — Built a real-time Three.js vehicle configurator and led research on component customization, VR/AR, animations, sound effects, and an AI chatbot.
+- **STIHL B2B/B2C · E-commerce** — Built responsive Adobe Experience Manager interfaces for multiple markets and streamlined releases with Azure Pipelines.
+- **Fresenius · Healthcare commerce** — Built an Angular and SAP Spartacus storefront covering product discovery, cart management, and order placement.
+- **Company Dashboard · Internal tools** — Improved accessibility, built image carousels with Azure Blob Storage and Azure Front Door, and integrated employee data via Microsoft Graph.
 
-* Adobe Experience Manager (AEM)
-* Contentstack (Certified with **Contentstack Implementation Certification**)
+### Capgemini Engineering · 2019–2022
 
-**Backend Technologies:**
+- **Proximus · Telecommunications** — Built Angular e-commerce flows and reusable design-system components, including checkout for Dutch, French, German, and English markets.
+- **DTX · Healthcare** — Developed SwiftUI screens, built a Node.js backend, and added automated unit and mobile UI tests.
 
-* Node.js
-* .NET C#
-* Spring Boot
-* SQL/NoSQL
-* Python
+### Freelance websites
 
-**DevOps:**
+Built with React, TypeScript, and Tailwind CSS, with GitHub and Netlify for version control and hosting.
 
-* Azure (Certified with **AZ-900** and **AZ-204**)
-* AWS
-* GitHub
-* Jenkins
-* Docker
+- [Romeu Januário](https://romeujanuariotherapy.com/)
+- [Marina Araújo](https://marinaraujofisio.com/)
+- [Dr. André Yee](https://drandreyee.com/)
+- [Dr. Jorge Pon](https://www.drjorgepon.com/)
 
-**Additional Skills & Interests:**
-* Machine learning
-* Natural Language Processing
-* Semantic & Accessible HTML
-* Progressive Web Apps
-* UI Design (Figma)
-* 3D Modeling (Blender)
-* Electronic Music Production
+## Tech stack
 
-## Beyond code
+| Area                     | Technologies                                                                           |
+| ------------------------ | -------------------------------------------------------------------------------------- |
+| **Frontend & mobile**    | TypeScript, Next.js, React, Angular, Astro.js, Three.js, SCSS, Tailwind CSS, SwiftUI   |
+| **Backend**              | Spring Boot (Java), Node.js, C# / .NET, Python, REST APIs, Kafka                       |
+| **Data & content**       | PostgreSQL, Microsoft SQL Server, MySQL, MongoDB, AEM, Strapi, Contentstack            |
+| **Cloud & delivery**     | Azure, AWS, Docker, Kubernetes, Helm, GitHub Actions, Jenkins                          |
+| **Testing & monitoring** | Vitest, React Testing Library, Jest, WireMock, Postman, SonarQube, Black Duck, Grafana |
 
-I'm a firm believer in a balanced lifestyle. Outside of coding, you'll find me:
+</details>
 
-* Traveling
-* Learning Languages (I'm fluent in Portuguese (native), English, French, and Spanish, and I am currently learning German).
-* Listening to Music
-* Doing Sports
-* Gardening & DIY Projects
-* Spending time with loved ones
+## Education and credentials
 
-## Recent work
+- **MSc in Computer Science (AI focus)** · Universidade da Beira Interior · 2019–2021
+- **BSc in Computer Science** · Universidade da Beira Interior · 2014–2018
+- **Certifications:** AWS Developer Associate, Azure Developer Associate, Azure Fundamentals, and Contentstack Implementation Certification
+- **Training:** Three.js Journey
 
-Recently acquired 4 certifications and finished 2 client projects: 
-- AWS Developer Associate (DVA-C02)
-- Azure Fundamentals (AZ-900)
-- Azure Developer Associate (AZ-204)
-- Contentstack Implementation Certification
+## Beyond the code
 
-- [Romeu Januário's Portfolio](https://romeujanuariotherapy.com/) built with React, Tailwind CSS, and Netlify.
-- [Marina Araújo's Portfolio](https://marinaraujofisio.com/) built with React, Tailwind CSS, and Netlify.
+**Languages:** Portuguese (native), English (C1), French (B2), Spanish (B2), and German (A2).
 
-Currently learning for a new AWS Certification.
+I enjoy solving problems with teams across disciplines, supporting colleagues, and keeping delivery focused on what clients need.
+
+**Personal tastes:**
+
+- **Sports:** Weightlifting, mountain biking, swimming, and soccer.
+- **Music:** Mostly eletronic dance music. My current favourite is _Synchronize_ by Metrik.
+- **Other interests:** Puzzles, travelling, cuisine, and agriculture & pIY Projects
 
 ## Let's Connect!
 
 I'm always available, feel free to reach out!
-
-Please visit my social media: 
-
-- [Professional Web Portfolio](https://joao-saraiva-dev.netlify.app/)
-- [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-saraiva-ab662b197/)
-- [Twitter](https://x.com/JohnnySaraiva00)
-
-![](https://komarev.com/ghpvc/?username=Johnnydev001)
